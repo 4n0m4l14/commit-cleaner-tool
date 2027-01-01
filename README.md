@@ -8,6 +8,8 @@ Bienvenido a **`commit_cleaner.py`**: una herramienta **quirúrgica y (cuando ha
 
 **Cero dependencias externas.** Ni `pip install`, ni BFG en Java, ni rezarle a Stack Overflow a las 3 de la mañana.
 
+![commit-cleaner-tool terminal demo](assets/demo.svg)
+
 ---
 
 ## ADVERTENCIA NUCLEAR (lee esto antes de pulsar Enter)

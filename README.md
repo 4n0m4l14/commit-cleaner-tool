@@ -283,3 +283,6 @@ Puedes usarlo, modificarlo y compartirlo libremente para **fines personales, edu
 Required Notice: Copyright 2026 4n0m4l14 (https://github.com/4n0m4l14/commit-cleaner-tool)
 ```
 
+> **¿Necesitas una licencia comercial o una auditoría/limpieza asistida de un repositorio de empresa?**  
+> Escríbeme por [LinkedIn](https://www.linkedin.com/in/christian-pizarro-ciberseguridad/) (o vía mi [asistente automatizado](https://t.me/christian_pizarro_goblin_bot)).
+
